@@ -25,8 +25,8 @@ Server should probably come back with a "fatal" error.
 * Immunization with unpopulated .patient reference
 * Immunization without occurrence[x]
 * Immunization with occurrenceString populated
-* Immunization with occurrenceString in the future
-* Immunization with occurrenceString before the date of birth of the patient
+* Immunization with occurrenceDateTime in the future
+* Immunization with occurrenceDateTime before the date of birth of the patient
 
 # Negative Test Cases - Clinical data has a problem
 
