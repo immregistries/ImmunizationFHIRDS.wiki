@@ -41,6 +41,7 @@ Operation is valid but the content has big problems.
 * Immunization that was administered while the patient was too young
 * Immunization that was administered while the patient was too old
 * Immunization that was administered too soon after a previous dose
+* Assessment Date in the past, but including an Immunization with an administration date after the Assessment Date
 
 
 # Considered but not Included
