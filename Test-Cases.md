@@ -24,7 +24,6 @@ Server should probably come back with a "fatal" error.
 * Immunization without vaccination date in .occurrenceDateTime
 * Immunization with unpopulated .patient reference
 * Immunization without occurrence[x]
-* Immunization with occurrenceString populated
 * Immunization with occurrenceDateTime in the future
 * Immunization with occurrenceDateTime before the date of birth of the patient
 
